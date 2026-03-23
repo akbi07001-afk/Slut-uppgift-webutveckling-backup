@@ -1,0 +1,59 @@
+.body {
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    background-color: blue;
+}
+
+.navigation {
+    background-color: #707070;
+    padding: 0;
+    position: relative;
+}
+
+.List {
+    display: flex;
+    list-style: none;
+    max-width: 960px;
+    margin: 0 auto;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.List li {
+    flex: 1;
+    min-width: 100px;
+}
+
+.List a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.List a:hover {
+    Background-color: #c300ff;
+}
+
+.image {
+    max-width: 500px;
+    height: 300px;
+    margin: auto;
+    display: block;
+}
+
+.h1{
+    text-align: center;
+}
+
+
+
+.Forms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
